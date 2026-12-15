@@ -4,214 +4,300 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Budget Master — Controla tus gastos hablando</title>
-  <meta name="description" content="Budget Master es una aplicación web para registrar y controlar tus gastos e ingresos por voz o texto. 30 días gratis y después 3,99 € en un pago único.">
+  <meta name="description" content="Budget Master registra y clasifica tus gastos e ingresos por voz o texto. 7 días de prueba con pago activado y después 2,99 € en un pago único. Acceso de por vida.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0D0919">
   <link rel="icon" href="logo.png">
-  <link rel="stylesheet" href="styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Budget Master">
+  <meta property="og:url" content="https://unapecsa.github.io/budget-bot-site/">
+  <meta property="og:title" content="Budget Master — Controla tus gastos hablando">
+  <meta property="og:description" content="Registra y clasifica tus gastos e ingresos por voz o texto. 7 días de prueba con pago activado y después 2,99 € en un pago único. Acceso de por vida.">
+  <meta property="og:image" content="https://unapecsa.github.io/budget-bot-site/screens/charts.png">
+  <meta property="og:image:width" content="780">
+  <meta property="og:image:height" content="1760">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Budget Master — Controla tus gastos hablando">
+  <meta name="twitter:description" content="Registra y clasifica tus gastos e ingresos por voz o texto. 7 días de prueba con pago activado y después 2,99 € en un pago único. Acceso de por vida.">
+  <meta name="twitter:image" content="https://unapecsa.github.io/budget-bot-site/screens/charts.png">
+  <link rel="preload" href="fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/InstrumentSerif-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="landing.css">
+  <script>setTimeout(function(){if(!window.__bmReady)document.documentElement.classList.add('reveal-off')},2500)</script>
+  <script src="landing.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
 
-<header class="nav">
-  <div class="wrap nav-in">
-    <a class="brand" href="./"><img src="logo.png" alt="Budget Master" width="52" height="52"><span>Budget Master</span></a>
-    <nav>
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="./" aria-label="Budget Master, inicio">
+      <img src="logo.png" alt="" width="36" height="36">
+      <span>Budget Master</span>
+    </a>
+    <nav class="site-nav" aria-label="Principal">
       <a href="#producto">Producto</a>
       <a href="#como">Cómo funciona</a>
       <a href="#precio">Precio</a>
       <a href="#faq">Preguntas</a>
       <a href="#contacto">Contacto</a>
     </nav>
-    <a class="btn btn-sm" href="https://51-170-45-164.sslip.io" target="_blank" rel="noopener">Abrir la app</a>
+    <a class="btn btn--ghost btn--sm" href="https://51-170-45-164.sslip.io" target="_blank" rel="noopener">Abrir la app<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
   </div>
 </header>
 
-<main>
+<main id="contenido">
 
-  <section class="hero">
-    <div class="wrap hero-in">
-      <div>
-        <span class="pill">Aplicación web instalable (PWA)</span>
-        <h1>Tus gastos, por voz y en segundos</h1>
-        <p class="lead">
-          Budget Master registra y organiza tus gastos e ingresos cuando se lo cuentas hablando o
-          escribiendo. Categorías automáticas, presupuesto mensual, gastos recurrentes, metas de ahorro
-          y cuentas compartidas. Tus datos, cifrados y solo tuyos.
-        </p>
-        <div class="cta">
-          <a class="btn" href="https://51-170-45-164.sslip.io" target="_blank" rel="noopener">Empezar gratis</a>
-          <a class="btn btn-ghost" href="#precio">Ver el precio</a>
-        </div>
-        <p class="tiny">30 días gratis · después <b>3,99 € en un pago único</b> · sin suscripciones</p>
-      </div>
+<section class="hero" data-parallax-scope aria-labelledby="hero-t">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__glow hero__glow--a" data-parallax="120"></div>
+    <div class="hero__glow hero__glow--b" data-parallax="60"></div>
+  </div>
 
-      <div class="shots" aria-label="Capturas de la app en el móvil">
-          <a class="shot" href="screens/charts.png" target="_blank" rel="noopener" title="Gráficos: KPIs y reparto por categorías">
-            <img src="screens/charts.png" alt="Gráficos de Budget Master: KPIs del mes y reparto por categorías" width="390" height="880" decoding="async">
-          </a>
-          <a class="shot" href="screens/gastos.png" target="_blank" rel="noopener" title="Gastos: lista y pestañas Recurrentes, Futuros y Metas">
-            <img src="screens/gastos.png" alt="Lista de gastos con las pestañas Gastos, Recurrentes, Futuros y Metas" width="390" height="844" decoding="async">
-          </a>
-          <a class="shot" href="screens/chat.png" target="_blank" rel="noopener" title="Chat IA: ejemplos de gastos e ingresos">
-            <img src="screens/chat.png" alt="Chat de Budget Master con ejemplos de gastos e ingresos" width="390" height="844" loading="lazy" decoding="async">
-          </a>
-          <p class="shots-note">Capturas reales de la app · toca para ampliar</p>
-      </div>
+  <div class="wrap hero__in">
+    <p class="eyebrow eyebrow--pill" data-reveal style="--i:0">Aplicación web instalable (PWA)</p>
+    <h1 id="hero-t" data-reveal style="--i:1">Tus gastos, <em class="h1__accent">por voz</em> y&nbsp;en&nbsp;segundos</h1>
+    <p class="lead" data-reveal style="--i:2">Budget Master registra y organiza tus gastos e ingresos cuando se lo cuentas hablando o escribiendo. Categorías automáticas, presupuesto mensual, gastos recurrentes, metas de ahorro y cuentas compartidas. Tus datos, cifrados y solo tuyos.</p>
+    <div class="hero__cta" data-reveal style="--i:3">
+      <a class="btn" href="https://51-170-45-164.sslip.io" target="_blank" rel="noopener">Empezar gratis<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+      <a class="btn btn--ghost" href="#precio">Ver el precio</a>
     </div>
-  </section>
+    <p class="hero__meta" data-reveal style="--i:4">7 días de prueba con pago activado · después <b>2,99 € en un pago único</b> · sin suscripciones</p>
+  </div>
 
-  <section id="producto">
-    <div class="wrap">
-      <h2>Qué es Budget Master</h2>
-      <p class="sub">
-        Un gestor de finanzas personales pensado para usarlo en el móvil, en segundos. Sin hojas de
-        cálculo ni formularios: le cuentas lo que has gastado y la app lo clasifica sola.
-      </p>
-      <div class="grid">
-        <div class="card"><span class="em">🎤</span><h3>Por voz o texto</h3>
-          <p>«Cena 30 y gasolina 50» o una nota de voz. La app entiende fechas, importes y varios gastos en un mismo mensaje.</p></div>
-        <div class="card"><span class="em">🏷️</span><h3>Categorías automáticas</h3>
-          <p>Cada movimiento se clasifica en tus categorías y subcategorías, con etiqueta de deseo (wants) o necesidad (needs).</p></div>
-        <div class="card"><span class="em">📊</span><h3>Presupuesto y 50/30/20</h3>
-          <p>Consulta gasto real, comprometido y previsión de cierre del mes, con tu meta de ahorro.</p></div>
-        <div class="card"><span class="em">🔁</span><h3>Recurrentes y futuros</h3>
-          <p>Alquiler, suscripciones o un cargo puntual: se descuentan del presupuesto en su fecha.</p></div>
-        <div class="card"><span class="em">🎯</span><h3>Metas de ahorro</h3>
-          <p>Define un objetivo y una fecha; la app calcula cuánto necesitas apartar cada mes.</p></div>
-        <div class="card"><span class="em">👥</span><h3>Cuentas compartidas</h3>
-          <p>Gestiona tu cuenta personal y una compartida con otra persona, cada una con sus datos.</p></div>
+  <div class="hero__stage" role="group" aria-label="Capturas de la app en el móvil">
+    <span class="hero__chip" data-parallax="220" aria-hidden="true">2,99 € · pago único</span>
+    <a class="shot shot--chat" data-parallax="70" href="screens/chat.png" target="_blank" rel="noopener" title="Ampliar: Chat IA" aria-label="Ampliar captura del chat de Budget Master (se abre en una pestaña nueva)">
+      <picture>
+        <source srcset="screens/chat.webp" type="image/webp">
+        <img src="screens/chat.png" width="780" height="1688" alt="Chat de Budget Master con ejemplos de gastos e ingresos" decoding="async">
+      </picture>
+    </a>
+    <a class="shot shot--gastos" data-parallax="140" href="screens/gastos.png" target="_blank" rel="noopener" title="Ampliar: Gastos" aria-label="Ampliar captura de Gastos (se abre en una pestaña nueva)">
+      <picture>
+        <source srcset="screens/gastos.webp" type="image/webp">
+        <img src="screens/gastos.png" width="780" height="1688" alt="Lista de gastos con las pestañas Gastos, Recurrentes, Futuros y Metas" decoding="async" fetchpriority="high">
+      </picture>
+    </a>
+  </div>
+</section>
+
+<section id="producto" data-parallax-scope aria-labelledby="producto-t">
+  <div class="wrap">
+    <header class="sec-head" data-reveal style="--i:0">
+      <p class="eyebrow">Producto</p>
+      <h2 id="producto-t">Qué es Budget Master</h2>
+      <p class="sub">Un gestor de finanzas personales pensado para usarlo en el móvil, en segundos. Sin hojas de cálculo ni formularios: le cuentas lo que has gastado y la app lo clasifica sola.</p>
+    </header>
+
+    <ul class="caps">
+      <li class="cap" data-reveal style="--i:0">
+        <span class="cap__num" aria-hidden="true">01</span>
+        <svg class="cap__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>
+        <h3>Por voz o texto</h3>
+        <p>«Cena 30 y gasolina 50» o una nota de voz. La app entiende fechas, importes y varios gastos en un mismo mensaje.</p>
+      </li>
+      <li class="cap" data-reveal style="--i:1">
+        <span class="cap__num" aria-hidden="true">02</span>
+        <svg class="cap__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
+        <h3>Categorías automáticas</h3>
+        <p>Cada movimiento se clasifica en tus categorías y subcategorías, con etiqueta de deseo (wants) o necesidad (needs).</p>
+      </li>
+      <li class="cap" data-reveal style="--i:2">
+        <span class="cap__num" aria-hidden="true">03</span>
+        <svg class="cap__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>
+        <h3>Presupuesto y 50/30/20</h3>
+        <p>Consulta gasto real, comprometido y previsión de cierre del mes, con tu meta de ahorro.</p>
+      </li>
+      <li class="cap" data-reveal style="--i:3">
+        <span class="cap__num" aria-hidden="true">04</span>
+        <svg class="cap__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17 2l4 4-4 4"/><path d="M3 11V8a2 2 0 0 1 2-2h16"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v3a2 2 0 0 1-2 2H3"/></svg>
+        <h3>Recurrentes y futuros</h3>
+        <p>Alquiler, suscripciones o un cargo puntual: se descuentan del presupuesto en su fecha.</p>
+      </li>
+      <li class="cap" data-reveal style="--i:4">
+        <span class="cap__num" aria-hidden="true">05</span>
+        <svg class="cap__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+        <h3>Metas de ahorro</h3>
+        <p>Define un objetivo y una fecha; la app calcula cuánto necesitas apartar cada mes.</p>
+      </li>
+      <li class="cap" data-reveal style="--i:5">
+        <span class="cap__num" aria-hidden="true">06</span>
+        <svg class="cap__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 5.5a3 3 0 0 1 0 5.8"/><path d="M18 20a6 6 0 0 0-3-5.2"/></svg>
+        <h3>Cuentas compartidas</h3>
+        <p>Gestiona tu cuenta personal y una compartida con otra persona, cada una con sus datos.</p>
+      </li>
+    </ul>
+
+    <figure class="feature-shot" data-reveal style="--i:0">
+      <div class="feature-shot__media" data-parallax="40">
+        <a href="screens/charts.png" target="_blank" rel="noopener" title="Ampliar: Gráficos" aria-label="Ampliar captura de Gráficos (se abre en una pestaña nueva)">
+          <picture>
+            <source srcset="screens/charts.webp" type="image/webp">
+            <img src="screens/charts.png" width="780" height="1760" alt="Gráficos de Budget Master: KPIs del mes y reparto por categorías" loading="lazy" decoding="async">
+          </picture>
+        </a>
       </div>
-    </div>
-  </section>
+      <figcaption class="feature-shot__cap">
+        <p class="eyebrow">En la app</p>
+        <h3>Tus números, de un vistazo</h3>
+        <p>KPIs del mes y reparto por categorías, en una sola pantalla.</p>
+        <p class="feature-shot__hint">Captura real de la app · toca para ampliar</p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
 
-  <section id="como">
-    <div class="wrap">
-      <h2>Cómo funciona</h2>
-      <p class="sub">Tres pasos y ya está. No hace falta tarjeta para empezar.</p>
-      <div class="steps">
-        <div class="step">
-          <h3>Crea tu cuenta</h3>
-          <p>Entra en la web con un usuario y contraseña. Tu prueba gratuita de 30 días empieza en ese momento.</p>
-        </div>
-        <div class="step">
-          <h3>Habla o escribe</h3>
-          <p>«gasto de 12,50 en uber eats ayer». La app lo entiende, lo clasifica y lo guarda al instante.</p>
-        </div>
-        <div class="step">
-          <h3>Instálala en el móvil</h3>
-          <p>Añádela a la pantalla de inicio y úsala como una app, a pantalla completa y sin navegador.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="como" aria-labelledby="como-t">
+  <div class="wrap">
+    <header class="sec-head" data-reveal style="--i:0">
+      <p class="eyebrow">En tres pasos</p>
+      <h2 id="como-t">Cómo funciona</h2>
+      <p class="sub">Tres pasos y ya está. Empiezas con 7 días de prueba y el pago único de 2,99 € se ejecuta al terminar el día 7.</p>
+    </header>
+    <ol class="steps">
+      <li class="step" data-reveal style="--i:0">
+        <span class="step__num" aria-hidden="true">01</span>
+        <h3>Crea tu cuenta</h3>
+        <p>Entra en la web con un usuario y contraseña. Tu prueba de 7 días empieza en ese momento: se guarda tu método de pago y el cargo de 2,99 € se ejecuta automáticamente al terminar el día 7.</p>
+      </li>
+      <li class="step" data-reveal style="--i:1">
+        <span class="step__num" aria-hidden="true">02</span>
+        <h3>Habla o escribe</h3>
+        <p>«Gasto de 12,50 en Uber Eats ayer». La app lo entiende, lo clasifica y lo guarda al instante.</p>
+      </li>
+      <li class="step" data-reveal style="--i:2">
+        <span class="step__num" aria-hidden="true">03</span>
+        <h3>Instálala en el móvil</h3>
+        <p>Añádela a la pantalla de inicio y úsala como una app, a pantalla completa y sin navegador.</p>
+      </li>
+    </ol>
+  </div>
+</section>
 
-  <section id="precio">
-    <div class="wrap">
-      <h2>Precio claro: pagas una vez</h2>
-      <p class="sub">Sin suscripciones, sin cargos mensuales y sin sorpresas. Empiezas gratis y decides después.</p>
-      <div class="price-wrap">
-        <div class="price-card">
-          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">
-            <span class="badge badge-green">30 días gratis</span>
-            <span class="badge badge-amber">Sin suscripción</span>
+<section id="precio" data-parallax-scope aria-labelledby="precio-t">
+  <div class="price-bg" aria-hidden="true">
+    <div class="price-glow" data-parallax="80"></div>
+    <span class="price-watermark" data-parallax="200">2,99 €</span>
+  </div>
+
+  <div class="wrap">
+    <header class="sec-head sec-head--center" data-reveal style="--i:0">
+      <p class="eyebrow">Precio</p>
+      <h2 id="precio-t">Precio claro: pagas una vez</h2>
+      <p class="sub">Sin suscripciones, sin cargos mensuales y sin sorpresas. Pruebas 7 días y pagas 2,99 € una sola vez.</p>
+    </header>
+
+    <div class="price-grid">
+      <div class="price-card-mount" data-parallax="32">
+        <div class="price-card" data-reveal style="--i:0">
+          <div class="badges">
+            <span class="badge badge--ok">7 días de prueba</span>
+            <span class="badge badge--warn">Sin suscripción</span>
           </div>
-          <div class="price-top">
-            <span class="price-big">3,99 €</span>
-            <span class="price-note">pago único · precio final</span>
-          </div>
-          <p style="margin:0;color:var(--muted);font-size:14px">Acceso de por vida a la aplicación con tu cuenta y todos tus datos.</p>
-          <ul class="price-list">
-            <li>30 días de prueba completa, sin tarjeta</li>
-            <li>Tras la prueba, pago único de 3,99 € (no se renueva)</li>
-            <li>Todos tus datos se conservan siempre</li>
-            <li>Gastos, ingresos, planes, metas y cuentas compartidas</li>
-            <li>Chat de voz y texto sin límites</li>
-            <li class="off">Sin anuncios y sin venta de datos</li>
+          <p class="price"><span class="price__num">2,99 €</span><span class="price__note">pago único · precio final</span></p>
+          <p class="price__lead">Acceso de por vida a la aplicación con tu cuenta y todos tus datos.</p>
+          <ul class="checks">
+            <li><svg class="check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span>7 días de prueba con pago activado</span></li>
+            <li><svg class="check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span>Al empezar la prueba se guarda tu método de pago; el cargo de 2,99 € se ejecuta automáticamente al terminar el día 7</span></li>
+            <li><svg class="check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span>Tras el pago, acceso de por vida: sin cargos recurrentes ni renovaciones</span></li>
+            <li><svg class="check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span>Si el pago no se completa, la cuenta pasa a solo lectura: consultas tus datos, pero no añades ni editas nada y no se borra nada</span></li>
+            <li><svg class="check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span>Gastos, ingresos, planes, metas y cuentas compartidas</span></li>
+            <li><svg class="check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span>Chat de voz y texto sin límites</span></li>
+            <li><svg class="check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span>Sin anuncios y sin venta de datos</span></li>
           </ul>
-          <a class="btn" href="https://51-170-45-164.sslip.io" target="_blank" rel="noopener">Crear cuenta gratis</a>
-          <div class="pay-row">
-            <span class="pay-chip">Tarjeta</span>
-            <span class="pay-chip">Apple Pay</span>
-            <span class="pay-chip">Google Pay</span>
-            <span class="pay-chip">Pago seguro con Stripe</span>
-          </div>
-        </div>
-        <div class="side">
-          <div class="note">
-            <b>Si no pagas, no pierdes nada.</b> Al terminar los 30 días tu cuenta pasa a
-            <b>solo lectura</b>: puedes seguir consultando todos tus movimientos, pero no añadir ni
-            editar hasta que hagas el pago único.
-          </div>
-          <div class="card">
-            <h3>¿Necesitas factura?</h3>
-            <p>Indica tu email al pagar y te enviamos el recibo. Para factura con tus datos fiscales,
-              escríbenos y te la emitimos.</p>
-          </div>
-          <div class="card">
-            <h3>Reembolsos</h3>
-            <p>Consulta nuestra <a href="reembolsos.html">política de reembolsos</a>. Al ser un
-              contenido digital, se aplica el derecho de desistimiento de 14 días con las condiciones
-              indicadas.</p>
-          </div>
+          <a class="btn btn--block" href="https://51-170-45-164.sslip.io" target="_blank" rel="noopener">Crear cuenta gratis<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+          <ul class="pay-row" aria-label="Métodos de pago">
+            <li class="pay-chip">Tarjeta</li>
+            <li class="pay-chip">Apple Pay</li>
+            <li class="pay-chip">Google Pay</li>
+            <li class="pay-chip">Pago seguro con Stripe</li>
+          </ul>
         </div>
       </div>
-    </div>
-  </section>
 
-  <section id="faq">
-    <div class="wrap">
-      <h2>Preguntas frecuentes</h2>
+      <aside class="price-side" aria-label="Notas sobre el pago">
+        <div class="note" data-reveal style="--i:1">
+          <p><b>Si no pagas, no pierdes nada.</b> Al terminar los 7 días, si el pago no se completa, tu cuenta pasa a <b>solo lectura</b>: puedes seguir consultando todos tus movimientos, pero no añadir ni editar hasta que hagas el pago único. No se borra nada.</p>
+        </div>
+        <div class="card" data-reveal style="--i:2">
+          <h3>¿Necesitas factura?</h3>
+          <p>Indica tu email al pagar y te enviamos el recibo. Para factura con tus datos fiscales, escríbenos y te la emitimos.</p>
+        </div>
+        <div class="card" data-reveal style="--i:3">
+          <h3>Reembolsos</h3>
+          <p>Consulta nuestra <a href="reembolsos.html">política de reembolsos</a>. Al ser un contenido digital, se aplica el derecho de desistimiento de 14 días con las condiciones indicadas.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-t">
+  <div class="wrap faq-layout">
+    <header class="sec-head faq-head" data-reveal style="--i:0">
+      <p class="eyebrow">Preguntas</p>
+      <h2 id="faq-t">Preguntas frecuentes</h2>
       <p class="sub">Lo que más nos preguntan antes de empezar.</p>
-      <div class="faq">
-        <details><summary>¿Es una suscripción?</summary>
-          <p>No. Pagas 3,99 € una sola vez y tienes acceso de por vida. No hay renovaciones ni cargos
-            recurrentes.</p></details>
-        <details><summary>¿Qué pasa cuando terminan los 30 días gratis?</summary>
-          <p>Sigues entrando y viendo todos tus datos en modo solo lectura. No se borra nada. Para
-            volver a añadir o editar, haces el pago único cuando quieras.</p></details>
-        <details><summary>¿Cómo puedo pagar?</summary>
-          <p>Con tarjeta de débito o crédito, Apple Pay o Google Pay, a través de Stripe. No necesitas
-            cuenta en Stripe ni en PayPal. Los datos de tu tarjeta los gestiona Stripe; nosotros no los
-            almacenamos.</p></details>
-        <details><summary>¿Tengo que instalar algo?</summary>
-          <p>No. Funciona en el navegador. Si quieres, puedes añadirla a la pantalla de inicio del móvil
-            y se abre como una app.</p></details>
-        <details><summary>¿Dónde están mis datos?</summary>
-          <p>En un servidor propio dentro de la Unión Europea, cifrados en reposo. Tus notas de voz se
-            procesan para transcribirlas y se eliminan: no se almacena el audio.</p></details>
-        <details><summary>¿Puedo borrar mi cuenta?</summary>
-          <p>Sí. Escríbenos desde el email con el que te registraste y eliminamos tu cuenta y tus datos.
-            Más información en la <a href="privacy.html">política de privacidad</a>.</p></details>
-        <details><summary>¿La app está en español?</summary>
-          <p>Sí, está pensada para español: entiende frases naturales como «ayer pagué 20 en el
-            supermercado» o «gasto recurrente de 10 de Spotify cada mes».</p></details>
-      </div>
-    </div>
-  </section>
+    </header>
 
-  <section id="contacto">
-    <div class="wrap">
-      <div class="contact">
-        <div>
-          <h2>Contacto</h2>
-          <p>¿Dudas antes de pagar, facturas o soporte? Escríbenos y te respondemos en 24-48 h laborables.</p>
-        </div>
-        <a class="btn" href="mailto:budgetmastersupport@protonmail.com?subject=Budget%20Master">budgetmastersupport@protonmail.com</a>
-      </div>
+    <div class="faq" data-reveal style="--i:1">
+      <details>
+        <summary>¿Es una suscripción?<svg class="faq-chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq__a"><p>No. Pagas 2,99 € una sola vez y tienes acceso de por vida. No hay renovaciones ni cargos recurrentes.</p></div>
+      </details>
+      <details>
+        <summary>¿Cómo funciona la prueba de 7 días?<svg class="faq-chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq__a"><p>Al crear la cuenta se guarda tu método de pago y empiezan los 7 días de prueba. El cargo de 2,99 € se ejecuta automáticamente al terminar el día 7. Si el pago no se completa, la cuenta pasa a solo lectura: sigues entrando y viendo todos tus datos, pero no puedes añadir ni editar nada. No se borra nada. Para volver a añadir o editar, completa el pago único cuando quieras.</p></div>
+      </details>
+      <details>
+        <summary>¿Cómo puedo pagar?<svg class="faq-chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq__a"><p>Con tarjeta de débito o crédito, Apple Pay o Google Pay, a través de Stripe. No necesitas cuenta en Stripe ni en PayPal. Los datos de tu tarjeta los gestiona Stripe; nosotros no los almacenamos.</p></div>
+      </details>
+      <details>
+        <summary>¿Tengo que instalar algo?<svg class="faq-chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq__a"><p>No. Funciona en el navegador. Si quieres, puedes añadirla a la pantalla de inicio del móvil y se abre como una app.</p></div>
+      </details>
+      <details>
+        <summary>¿Dónde están mis datos?<svg class="faq-chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq__a"><p>En un servidor propio dentro de la Unión Europea, cifrados en reposo. Tus notas de voz se procesan para transcribirlas y se eliminan: no se almacena el audio.</p></div>
+      </details>
+      <details>
+        <summary>¿Puedo borrar mi cuenta?<svg class="faq-chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq__a"><p>Sí. Escríbenos desde el email con el que te registraste y eliminamos tu cuenta y tus datos. Más información en la <a href="privacy.html">política de privacidad</a>.</p></div>
+      </details>
+      <details>
+        <summary>¿La app está en español?<svg class="faq-chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq__a"><p>Sí, está pensada para español: entiende frases naturales como «ayer pagué 20 en el supermercado» o «gasto recurrente de 10 de Spotify cada mes».</p></div>
+      </details>
     </div>
-  </section>
+  </div>
+</section>
+
+<section id="contacto" aria-labelledby="contacto-t">
+  <div class="wrap">
+    <div class="contact" data-reveal style="--i:0">
+      <p class="eyebrow">Hablemos</p>
+      <h2 id="contacto-t">Contacto</h2>
+      <p class="contact__text">¿Dudas antes de pagar, facturas o soporte? Escríbenos y te respondemos en 24-48 h laborables.</p>
+      <a class="btn" href="mailto:budgetmastersupport@protonmail.com?subject=Budget%20Master">budgetmastersupport@protonmail.com</a>
+    </div>
+  </div>
+</section>
 
 </main>
 
-<footer>
-  <div class="wrap foot-in">
-    <div>© 2026 Budget Master · Hecho en España · Pagos con Stripe</div>
-    <div class="foot-links">
+<footer class="site-foot">
+  <div class="wrap site-foot__in">
+    <p>© 2026 Budget Master · Hecho en España · Pagos con Stripe</p>
+    <nav class="site-foot__links" aria-label="Legal">
       <a href="terminos.html">Términos y condiciones</a>
       <a href="privacy.html">Privacidad</a>
       <a href="reembolsos.html">Reembolsos</a>
       <a href="aviso-legal.html">Aviso legal</a>
-    </div>
+    </nav>
   </div>
 </footer>
-
 </body>
 </html>
