@@ -167,7 +167,7 @@ section{padding-block:var(--section-y)}
 .feature-shot__media a{display:block;border-radius:16px;overflow:hidden;box-shadow:var(--shadow-shot);background:#0A0714}
 .feature-shot__media img{width:clamp(240px,30vw,360px);height:auto}
 @media (hover:hover){ .feature-shot__media a:hover{box-shadow:var(--shadow-shot-hover)} }
-.feature-shot__cap h3{font-size:var(--fs-h3);font-weight:560;letter-spacing:-.02em;margin:12px 0 8px}
+.feature-shot__cap h3{font-size:var(--fs-h3);font-weight:560;line-height:1.2;letter-spacing:-.02em;margin:12px 0 8px}
 .feature-shot__cap p{color:var(--muted);font-size:16px;max-width:40ch}
 .feature-shot__cap .feature-shot__hint{margin-top:12px;font-size:13px;color:var(--muted)}
 @media (max-width:1023px){ .caps{grid-template-columns:repeat(2,1fr)} }
@@ -183,7 +183,7 @@ section{padding-block:var(--section-y)}
 .steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
 .step{border-top:1px solid var(--border);padding-top:24px}
 .step__num{display:block;font-size:56px;font-weight:450;line-height:1;letter-spacing:-.04em;color:var(--accent);font-variant-numeric:tabular-nums;margin-bottom:20px}
-.step h3{font-size:var(--fs-h3);font-weight:560;letter-spacing:-.02em;margin-bottom:8px}
+.step h3{font-size:var(--fs-h3);font-weight:560;line-height:1.2;letter-spacing:-.02em;margin-bottom:8px}
 .step p{color:var(--muted);font-size:16px;max-width:38ch}
 @media (max-width:899px){
   .steps{grid-template-columns:1fr;gap:0}
@@ -216,7 +216,7 @@ section{padding-block:var(--section-y)}
 .note{padding:20px;border-radius:16px;background:var(--note-bg);box-shadow:inset 0 0 0 1px rgba(95,227,168,.30);font-size:15px;line-height:1.5;color:var(--muted)}
 .note b{color:var(--text);font-weight:560}
 .card{padding:20px;border-radius:16px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--border)}
-.card h3{font-size:18px;font-weight:560;margin-bottom:6px}
+.card h3{font-size:18px;font-weight:560;line-height:1.2;margin-bottom:6px}
 .card p{font-size:15px;line-height:1.5;color:var(--muted)}
 @media (max-width:899px){
   .price-grid{grid-template-columns:1fr;gap:16px}
@@ -247,6 +247,7 @@ details[open] > summary{color:var(--accent)}
 .contact__text{margin:12px auto 28px;max-width:52ch;color:var(--muted);font-size:var(--fs-lead);line-height:1.5}
 .contact .btn{max-width:100%}
 @media (max-width:400px){ .contact .btn{font-size:14px;padding:0 16px;letter-spacing:-.01em} }
+@media (max-width:340px){ .contact .btn{font-size:12px;padding:0 8px} }
 
 /* ---------- footer ---------- */
 .site-foot{margin-top:var(--section-y);border-top:1px solid var(--border);padding:32px 0 48px;color:var(--muted);font-size:13px}
